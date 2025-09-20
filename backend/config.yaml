@@ -1,0 +1,15 @@
+scraping:
+  max_workers: 4
+  request_delay: 2
+  timeout: 10
+
+selectors:
+  titles: ["h1", "h2.headline", ".post-title"]
+  content: [".entry-content", ".post-content"]
+
+
+
+
+
+
+
